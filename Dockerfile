@@ -14,7 +14,7 @@ ARG MY_GITHUB_USERNAME
 ARG BQ_IMPACTS_GITHUB_TOKEN
 
 # 3. Clone with Git LFS, install package, and guarantee all data files are in site-packages
-RUN git clone --depth 1 -b demo/all-indicators-fixed \
+RUN git clone --depth 1 -b master \
     https://${MY_GITHUB_USERNAME}:${BQ_IMPACTS_GITHUB_TOKEN}@github.com/BiodiversiteQuebec/bq_impact_indicators.git /tmp/bq \
     && cd /tmp/bq \
     && git lfs pull \
